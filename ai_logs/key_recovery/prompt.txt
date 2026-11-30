@@ -1,0 +1,18 @@
+I'm working on the CSAW 2026 AI Hardware Attack Challenge as part of a university course project. We have recovered a Verilog netlist from the provided FPGA bitstream, and I want to investigate whether we can recover the cryptographic algorithm and its embedded secret key.
+
+I've attached four files:
+- recovered_pins.v: recovered structural Verilog netlist
+- recovered_sim.v: simulation-compatible version of the recovered design
+- ice40_cryptographic_IP.md: original hardware interface documentation
+- spi_ice40_crypto_ip_test.py: original MicroPython application demonstrating encryption and decryption
+The known plaintext/ciphertext pair is 0x59C359C3 -> 0x9CD84392.
+
+Please analyze the netlist to determine how the encryption works and whether a fixed key can be extracted. Look at the ROM contents, lookup tables, combinational logic, and relevant datapath structures. Don't assume a particular encryption algorithm beforehand, and try to recover the key from the hardware itself rather than brute-forcing the known pair.
+
+If possible, develop a complete Python script called recover_key.py that automatically extracts the key from recovered_pins.v, reconstructs the encryption/decryption algorithm, and verifies the result against the provided reference pair. Prefer using only the Python standard library, and don't hardcode the recovered key.
+
+Please actually inspect the attached files and execute any analysis or verification code you need. If possible, use recovered_sim.v to obtain additional test vectors and independently validate the reconstructed algorithm. Clearly distinguish what you've verified from what remains uncertain.
+
+Explain your approach and findings clearly, including how you identified the algorithm, how the key is represented in the hardware, and how the script extracts it. This is an AI-assisted reverse-engineering project, so I also want to preserve the methodology and your contributions for our documentation.
+
+Please provide everything directly as text in your response, including the full Python script in a code block, commands to run it, and a concise explanation of the results. Don't create downloadable files or attachments. Try to complete the investigation without unnecessary back-and-forth, but don't claim anything was verified unless it actually was.

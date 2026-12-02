@@ -1,0 +1,11 @@
+# iCE40 UP5K (SG48) pin constraints for the recovered crypto core.
+# Port names are iCE40 package pins recovered from the original bitstream.
+set_io pin_36 36   # SCK       (SPI clock + system clock)
+set_io pin_34 34   # RST_N     (synchronous active-low reset)
+set_io pin_32 32   # MOSI
+set_io pin_31 31   # MISO
+set_io pin_28 28   # NORM_CS_N (active-low chip select)
+set_io pin_27 27   # START
+set_io pin_25 25   # ENC_DEC
+set_io pin_38 38   # BUSY      (onboard LED + ICE_TRIG)
+set_io pin_23 23   # ICE_LED

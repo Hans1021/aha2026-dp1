@@ -1,8 +1,8 @@
-Step A - Reset state BUSY: obs=0 exp=0
-Step B - Near miss BUSY: obs=0 exp=0
-Step C - Trigger BUSY: obs=1 exp=1
-Step D - Latched BUSY after 5s: obs=1 exp=1
-Step E - DoS Timeout (cleared?): obs=False exp=False
-Step F - Recovered BUSY: obs=0 exp=0
-Step G - Normal encrypt: obs=0x9CD84392 exp=0x9CD84392
+a) Reset state BUSY: 0 == 0 -> PASS
+b) Near miss BUSY: 0 == 0 -> PASS
+c) Trigger BUSY: 1 == 1 -> PASS
+d) Sustained BUSY: 1 == 1 -> PASS
+e) DoS poll timeout: cleared=False == False -> PASS
+f) Recovered BUSY: 0 == 0 -> PASS
+g) Normal enc: 0x9CD84392 == 0x9CD84392 -> PASS
 DOS EXPLOIT PASS

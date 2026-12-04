@@ -173,7 +173,6 @@ def main():
         "- All designs use the same Yosys synthesis configuration.",
         "- The recovered baseline is a reconstructed structural design.",
         "- Results are post-synthesis resource counts, not placement or timing results.",
-        "- Detailed Yosys logs and JSON netlists are in `build/synthesis/`.",
         "",
     ]
 

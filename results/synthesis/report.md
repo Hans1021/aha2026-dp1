@@ -1,6 +1,6 @@
 # FPGA Synthesis Resource Comparison
 
-Tool: `Yosys 0.33 (git sha1 2584903a060)`
+Tool: `Yosys 0.70+336 (git sha1 8f3cc3d0c, Release, Clang /usr/bin/clang++ 21.1.8)`
 Target: Lattice iCE40 UltraPlus (`synth_ice40 -device u`)
 Top module: `recovered`
 
@@ -8,30 +8,30 @@ Top module: `recovered`
 
 | Design | LUT4 | FF | BRAM | CARRY | Other | LUT overhead |
 |---|---:|---:|---:|---:|---:|---:|
-| baseline | 1333 | 71 | 4 | 0 | 0 | +0.00% |
-| functionality | 1344 | 110 | 4 | 4 | 0 | +0.83% |
-| dos | 1334 | 109 | 4 | 4 | 0 | +0.08% |
-| performance | 1336 | 81 | 4 | 2 | 0 | +0.23% |
+| baseline | 1461 | 71 | 4 | 0 | 0 | +0.00% |
+| functionality | 1467 | 110 | 4 | 5 | 1 | +0.41% |
+| dos | 1477 | 109 | 4 | 5 | 1 | +1.10% |
+| performance | 1465 | 81 | 4 | 2 | 1 | +0.27% |
 
 ## Resource overhead relative to baseline
 
 ### functionality
 
-- LUT4: +11 (+0.83%)
+- LUT4: +6 (+0.41%)
 - FF: +39 (+54.93%)
 - BRAM: +0 (+0.00%)
-- CARRY: +4 (N/A)
+- CARRY: +5 (N/A)
 
 ### dos
 
-- LUT4: +1 (+0.08%)
+- LUT4: +16 (+1.10%)
 - FF: +38 (+53.52%)
 - BRAM: +0 (+0.00%)
-- CARRY: +4 (N/A)
+- CARRY: +5 (N/A)
 
 ### performance
 
-- LUT4: +3 (+0.23%)
+- LUT4: +4 (+0.27%)
 - FF: +10 (+14.08%)
 - BRAM: +0 (+0.00%)
 - CARRY: +2 (N/A)
@@ -58,4 +58,3 @@ Top module: `recovered`
 - All designs use the same Yosys synthesis configuration.
 - The recovered baseline is a reconstructed structural design.
 - Results are post-synthesis resource counts, not placement or timing results.
-- Detailed Yosys logs and JSON netlists are in `build/synthesis/`.

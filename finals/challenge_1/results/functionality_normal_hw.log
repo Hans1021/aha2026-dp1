@@ -1,0 +1,6 @@
+SPI functional test pass
+IP core successfully busy
+IP core successfully finished
+Encryption value correct: b'9cd84392'
+IP core successfully finished
+Decryption value correct: b'59c359c3'

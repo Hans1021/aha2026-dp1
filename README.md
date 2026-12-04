@@ -1,3 +1,4 @@
+> **Part 2 Submission:** See [here](finals/challenge_1/) for the hardware demonstration.
 
 # CSAW 2026 AI Hardware Attack Challenge — Qualifier
 

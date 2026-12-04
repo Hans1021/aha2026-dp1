@@ -1,0 +1,5 @@
+Step A (Normal): expected 0x12345678, observed 0x12345678 - PASS
+Step B (Near Miss): expected 0xA6F03C58, observed 0xA6F03C58 - PASS
+Step C (Trigger): expected 0x590FC3A6, observed 0x590FC3A6 - PASS
+Step D (Recovery): expected 0x11223344, observed 0x11223344 - PASS
+FUNCTIONALITY EXPLOIT PASS
